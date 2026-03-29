@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glam & Glow - Pochettes de Maquillage Premium</title>
+    <meta name="description" content="Découvrez notre collection de pochettes de maquillage et de soins Glam & Glow. Qualité premium, design élégant et teintes rosées.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">Glam & Glow ✨</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#products">Boutique</a></li>
+            <li><a href="#about">À Propos</a></li>
+        </ul>
+        <div class="cart-icon" id="cart-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">L'élégance à portée de main.</h1>
+            <p class="hero-subtitle">Emportez vos essentiels de beauté partout avec style. Découvrez notre nouvelle collection de pochettes premium.</p>
+            <a href="#products" class="btn btn-primary">Découvrir la collection</a>
+        </div>
+        <div class="hero-image-container" style="perspective:1000px;">
+            <!-- Vidéo 3D 360 (Si l'utilisateur ajoute un fichier mp4) -->
+            <video src="sophia-360.mp4" class="hero-video" autoplay loop muted playsinline poster="sophia.jpg" onerror="this.style.display='none'; document.getElementById('hero-img-fallback').style.display='block';"></video>
+            
+            <!-- Fallback Image (utilisée tant que le fichier mp4 3D n'est pas présent) -->
+            <img src="sophia.jpg" id="hero-img-fallback" alt="Pochette Sophia 3D" class="hero-image css-3d-anim" onerror="this.src='https://placehold.co/800x800/ffb6c1/ffffff?text=Sophia+3D'">
+            
+            <div class="glass-card decor-card-1">✨ Tendance 2026</div>
+            <div class="glass-card decor-card-2">💖 100% Vegan</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <h2>Nos Pochettes Signatures</h2>
+            <p>Conçues pour protéger vos produits avec élégance.</p>
+        </div>
+        
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="sophia.jpg" alt="Pochette côtelée rose SOPHIA" onerror="this.src='https://placehold.co/600x600/ffe4e1/ff69b4?text=Pochette+Sophia'">
+                    <span class="badge">Nouveau</span>
+                </div>
+                <div class="product-info">
+                    <h3>Pochette Côtelée Rose "SOPHIA"</h3>
+                    <p class="price">35,00 €</p>
+                    <button class="btn btn-secondary add-to-cart" data-name="Pochette SOPHIA">Ajouter au panier</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="bindi.jpg" alt="Trousse Matelassée Florale Bindi Atelier" onerror="this.src='https://placehold.co/600x600/ffc0cb/ffffff?text=Trousse+Bindi'">
+                </div>
+                <div class="product-info">
+                    <h3>Trousse Matelassée "Bindi Atelier"</h3>
+                    <p class="price">28,00 €</p>
+                    <button class="btn btn-secondary add-to-cart" data-name="Trousse Bindi Atelier">Ajouter au panier</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="chouchou.jpg" alt="Pochette Moumoute Rose Chouchou" onerror="this.src='https://placehold.co/600x600/ffb6c1/ffffff?text=Pochette+Chouchou'">
+                    <span class="badge bestseller">Best-Seller</span>
+                </div>
+                <div class="product-info">
+                    <h3>Pochette Moumoute "Chouchou"</h3>
+                    <p class="price">32,00 €</p>
+                    <button class="btn btn-secondary add-to-cart" data-name="Pochette Chouchou">Ajouter au panier</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="wouf.jpg" alt="Trousse Léopard WOUF" onerror="this.src='https://placehold.co/600x600/ffe4e1/ff69b4?text=Trousse+WOUF'">
+                </div>
+                <div class="product-info">
+                    <h3>Trousse Léopard "WOUF"</h3>
+                    <p class="price">42,00 €</p>
+                    <button class="btn btn-secondary add-to-cart" data-name="Trousse Léopard WOUF">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container glass-panel">
+            <div class="about-text">
+                <h2>L'univers Glam & Glow</h2>
+                <p>Nous croyons que vos produits de beauté méritent un écrin aussi somptueux qu'eux. Nos pochettes sont créées avec amour, en utilisant des matériaux de haute qualité, durables et élégants. Parce que chaque détail compte pour sublimer votre quotidien.</p>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌿</div>
+                    <h4>Matériaux Haut de Gamme</h4>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✈️</div>
+                    <h4>Parfait pour le voyage</h4>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💧</div>
+                    <h4>Facile à nettoyer</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Glam & Glow ✨</h3>
+                <p>Votre beauté, toujours avec vous.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Liens Utiles</h4>
+                <ul>
+                    <li><a href="#hero">Accueil</a></li>
+                    <li><a href="#products">Boutique</a></li>
+                    <li><a href="#about">Notre Histoire</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact" style="display:flex; flex-direction:column; gap:0.5rem;">
+                <h4 style="margin-bottom:1rem; color:var(--text-dark);">Contactez-nous</h4>
+                <p style="margin:0;">📞 +33 6 12 34 56 78</p>
+                <p style="margin:0;">📸 <a href="https://instagram.com/" target="_blank" style="text-decoration:none; color:var(--text-light); transition:0.3s;" onmouseover="this.style.color='#ff69b4'" onmouseout="this.style.color='var(--text-light)'">@glam_and_glow_officiel</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Glam & Glow. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification (Hidden by default) -->
+    <div id="toast" class="toast">Produit ajouté au panier ! 🛍️</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
